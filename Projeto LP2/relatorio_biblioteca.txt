@@ -1,0 +1,11 @@
+========== RELATORIO DA BIBLIOTECA ==========
+
+Quantidade de titulos cadastrados: 1
+
+CODIGO   | TITULO                         | AUTOR                | TOTAL    | DISPON. 
+----------------------------------------------------------------------------
+1        | Percy Jackson                  | Rick                 | 11       | 10      
+
+TOTAL DE EXEMPLARES: 11
+EXEMPLARES DISPONIVEIS: 10
+EMPRESTIMOS ATIVOS: 1
